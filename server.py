@@ -12,7 +12,7 @@ import os
 import requests
 from flask import Flask, Response, request, send_from_directory
 
-ESP_IP = os.environ.get("ESP_IP", "192.168.1.9")
+ESP_IP = os.environ.get("ESP_IP", "10.160.119.200")
 HOST = os.environ.get("HOST", "127.0.0.1")
 PORT = int(os.environ.get("PORT", "8000"))
 ESP_TIMEOUT = 1.5  # detik; ESP8266 biasanya menjawab < 100 ms
