@@ -24,11 +24,11 @@ Pengaturan server (opsional, lewat environment variable):
 
 | Variabel | Default | Fungsi |
 |---|---|---|
-| `ESP_IP` | `192.168.1.100` | IP NodeMCU, samakan dengan firmware |
+| `ESP_IP` | `10.160.119.200` | IP NodeMCU, samakan dengan firmware |
 | `HOST` | `127.0.0.1` | isi `0.0.0.0` supaya bisa dibuka dari perangkat lain |
 | `PORT` | `8000` | port server |
 
-Contoh: `ESP_IP=192.168.0.50 python server.py`
+Contoh: `ESP_IP=10.160.119.200 python server.py`
 
 ## Gambar kondisi gedung
 
@@ -91,7 +91,7 @@ Timer LCD dihitung sendiri oleh NodeMCU dari waktu yang dikirim game di awal sta
 2. Arduino IDE: pasang paket board **ESP8266** (Boards Manager) dan library **LiquidCrystal I2C** oleh Frank de Brabander (Library Manager). Pilih board `NodeMCU 1.0 (ESP-12E Module)`.
 3. Buka `firmware/wumpus/wumpus.ino`, isi `WIFI_SSID` dan `WIFI_PASS`, lalu upload.
 4. Saat menyala, NodeMCU mengetes semua LED dan buzzer, lalu menampilkan **alamat IP-nya di LCD** (juga di Serial Monitor 115200). Catat IP itu.
-5. Jalankan server dengan IP tersebut: `ESP_IP=192.168.x.x python server.py` (Windows PowerShell: `$env:ESP_IP="192.168.x.x"; python server.py`).
+5. Jalankan server dengan IP tersebut: `ESP_IP=10.160.x.x python server.py` (Windows PowerShell: `$env:ESP_IP="10.160.x.x"; python server.py`).
 6. Buka http://localhost:8000. Badge pojok kanan atas menunjukkan `ESP: TERHUBUNG`.
 
 Komputer yang menjalankan `server.py` dan NodeMCU harus ada di WiFi/jaringan yang sama. Kalau ingin IP tetap, ubah `USE_STATIC_IP` di firmware.
