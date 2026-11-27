@@ -43,15 +43,15 @@
 #include <LiquidCrystal_I2C.h>
 
 // ================== PENGATURAN ==================
-const char* WIFI_SSID = "Kalorimeter";
-const char* WIFI_PASS = "Modul_2#";
+const char* WIFI_SSID = "ITK-LAB.X";
+const char* WIFI_PASS = "K@mpusM3rdeka!";
 
 // false = IP otomatis dari router (IP tampil di LCD + Serial Monitor saat menyala).
 // true  = IP tetap (isi 3 baris di bawah, samakan dengan ESP_IP di server.py).
-const bool USE_STATIC_IP = false;
-IPAddress STATIC_IP(192, 168, 1, 100);
-IPAddress GATEWAY(192, 168, 1, 1);
-IPAddress SUBNET(255, 255, 255, 0);
+const bool USE_STATIC_IP = true;
+IPAddress STATIC_IP(10, 160, 119, 200);
+IPAddress GATEWAY(10, 160, 116, 1);
+IPAddress SUBNET(255, 255, 252, 0);
 
 const uint8_t PIN_BLDG[3]   = { D5, D6, D7 };   // gedung E, F, G
 const uint8_t PIN_GREEN     = D0;               // hijau
