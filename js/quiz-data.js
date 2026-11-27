@@ -1,9 +1,8 @@
-// Bank soal kuis ranjau: seputar ITK, Wawasan IT, Teknologi Populer, dan Militer.
+// Bank soal kuis ranjau: jawaban singkat & ramah pengunjung awam.
 // `answer` = index jawaban benar di array `options`.
-// Urutan opsi diacak otomatis saat kuis ditampilkan, jadi aman ditulis berurutan.
-// Menambah soal: cukup tambah satu objek baru di bawah, game otomatis ikut mengacaknya.
+// Urutan opsi sudah diacak secara merata (0-3) dan tetap ikut teracak otomatis saat kuis tampil.
 const QUIZ_BANK = [
-    // --- SEPUTAR ITK (RINGAN) ---
+    // --- SEPUTAR ITK & LOKASI ---
     {
         question: "Kota Balikpapan berada di provinsi apa?",
         options: ["Kalimantan Selatan", "Kalimantan Timur", "Kalimantan Utara", "Kalimantan Tengah"],
@@ -21,143 +20,143 @@ const QUIZ_BANK = [
     },
     {
         question: "Apa kepanjangan dari ITK?",
-        options: ["Institut Teknologi Kalimantan", "Institut Teknik Kalimantan", "Institut Teknologi Kaltim", "Institut Terapan Kalimantan"],
-        answer: 0
+        options: ["Institut Teknik Kalimantan", "Institut Teknologi Kalimantan", "Institut Teknologi Kaltim", "Institut Terapan Kalimantan"],
+        answer: 1
     },
 
-    // --- WAWASAN IT GLOBAL & SEJARAH POPULER ---
+    // --- WAWASAN IT POPULER & INTERNET ---
     {
-        question: "Kawasan di California, Amerika Serikat yang terkenal sebagai pusat perusahaan teknologi raksasa dunia disebut...",
-        options: ["Silicon Valley", "Wall Street", "Hollywood", "Area 51"],
+        question: "Kawasan di Amerika Serikat yang menjadi pusat perusahaan teknologi dunia disebut...",
+        options: ["Wall Street", "Hollywood", "Silicon Valley", "Area 51"],
+        answer: 2
+    },
+    {
+        question: "Maskot ikonik sistem operasi Linux berbentuk hewan apa?",
+        options: ["Rubah", "Kucing", "Robot", "Penguin"],
+        answer: 3
+    },
+    {
+        question: "Layanan internet satelit milik Elon Musk (SpaceX) bernama...",
+        options: ["Skynet", "Starlink", "Galileo", "Palapa"],
+        answer: 1
+    },
+    {
+        question: "Virus komputer yang mengunci data lalu meminta uang tebusan disebut...",
+        options: ["Adware", "Spyware", "Freeware", "Ransomware"],
+        answer: 3
+    },
+    {
+        question: "Kode error '404' di browser berarti halaman...",
+        options: ["Tidak ditemukan", "Sedang loading", "Terkena virus", "Berhasil dimuat"],
         answer: 0
     },
     {
-        question: "Maskot ikonik dari sistem operasi Linux berbentuk hewan apa?",
-        options: ["Penguin", "Rubah", "Kucing", "Robot"],
-        answer: 0
+        question: "Fitur tap pada HP untuk cek saldo atau bayar e-money menggunakan teknologi...",
+        options: ["VPN", "BIOS", "NFC", "HDMI"],
+        answer: 2
     },
     {
-        question: "Teknologi internet satelit berkecepatan tinggi milik SpaceX yang banyak digunakan di daerah terpencil bernama...",
-        options: ["Starlink", "Skynet", "Galileo", "Palapa"],
-        answer: 0
+        question: "Sistem operasi smartphone yang memiliki logo robot hijau adalah...",
+        options: ["iOS", "Android", "Windows", "Linux"],
+        answer: 1
     },
     {
-        question: "Istilah 'Cloud Computing' dalam dunia IT merujuk pada layanan komputasi yang berjalan melalui...",
-        options: ["Internet", "Kabel LAN lokal", "Floppy Disk", "Bluetooth"],
-        answer: 0
-    },
-    {
-        question: "Apa nama serangan siber yang mengunci atau mengenkripsi data korban lalu meminta uang tebusan?",
-        options: ["Ransomware", "Adware", "Spyware", "Freeware"],
-        answer: 0
-    },
-    {
-        question: "Siapa tokoh yang dijuluki sebagai salah satu pelopor kecerdasan buatan (AI) dan pemecah kode mesin Enigma di Perang Dunia II?",
-        options: ["Alan Turing", "Elon Musk", "Mark Zuckerberg", "Jeff Bezos"],
-        answer: 0
-    },
-    {
-        question: "Kode error '404' yang sering muncul saat membuka halaman web berarti...",
-        options: ["Halaman tidak ditemukan", "Koneksi internet terputus", "Komputer terkena virus", "Sandi akun salah"],
-        answer: 0
-    },
-    {
-        question: "Teknologi pembayaran nirkabel jarak dekat pada smartphone (seperti untuk tap e-money) disebut...",
-        options: ["NFC", "VPN", "BIOS", "HDMI"],
-        answer: 0
-    },
-
-    // --- TEKNOLOGI MILITER POPULER & VIRAL ---
-    {
-        question: "Sistem pertahanan udara canggih milik Israel yang dirancang untuk mencegat roket dan artileri jarak pendek disebut...",
-        options: ["Iron Dome", "Patriot", "S-400", "Aegis"],
-        answer: 0
-    },
-    {
-        question: "Teknologi navigasi satelit (GPS) yang kita pakai sehari-hari di HP awalnya dikembangkan untuk keperluan...",
-        options: ["Militer Amerika Serikat", "Aplikasi ojek online", "Game balapan", "Siaran televisi"],
-        answer: 0
-    },
-    {
-        question: "Pesawat tempur atau pembom yang dirancang khusus agar sulit dideteksi oleh gelombang radar musuh disebut teknologi...",
-        options: ["Stealth (Siluman)", "Supersonic", "Autopilot", "Amphibious"],
-        answer: 0
-    },
-    {
-        question: "Pesawat nirawak yang dikendalikan dari jarak jauh atau otomatis dalam operasi pengintaian dan militer modern dikenal sebagai...",
-        options: ["Drone (UAV)", "Rover", "Sonar", "Satelit"],
-        answer: 0
-    },
-    {
-        question: "Sistem deteksi bawah air yang menggunakan gelombang suara untuk mendeteksi kapal selam atau ranjau laut disebut...",
-        options: ["Sonar", "Radar", "Lidar", "Infrared"],
-        answer: 0
-    },
-    {
-        question: "Kacamata khusus yang memungkinkan tentara melihat dengan jelas dalam kondisi gelap gulita disebut...",
-        options: ["Night Vision", "Virtual Reality", "Augmented Reality", "3D Glasses"],
-        answer: 0
+        question: "Tombol kombinasi di keyboard untuk menyalin (copy) teks adalah...",
+        options: ["Ctrl + V", "Ctrl + X", "Ctrl + Z", "Ctrl + C"],
+        answer: 3
     },
 
-    // --- PENGETAHUAN UMUM IT & PEMROGRAMAN ---
+    // --- TEKNOLOGI MILITER POPULER ---
+    {
+        question: "Sistem pertahanan udara canggih milik Israel yang terkenal mencegat roket disebut...",
+        options: ["Patriot", "Iron Dome", "S-400", "Aegis"],
+        answer: 1
+    },
+    {
+        question: "Teknologi GPS di HP awalnya diciptakan untuk keperluan...",
+        options: ["Ojek online", "Game balapan", "Militer AS", "Siaran TV"],
+        answer: 2
+    },
+    {
+        question: "Pesawat tempur yang dirancang sulit terdeteksi radar disebut pesawat...",
+        options: ["Supersonik", "Amfibi", "Otonom", "Siluman (Stealth)"],
+        answer: 3
+    },
+    {
+        question: "Pesawat tanpa awak yang dikendalikan dari jarak jauh disebut...",
+        options: ["Drone", "Rover", "Sonar", "Satelit"],
+        answer: 0
+    },
+    {
+        question: "Alat pendeteksi kapal selam menggunakan gelombang suara di bawah air disebut...",
+        options: ["Radar", "Lidar", "Sonar", "Infrared"],
+        answer: 2
+    },
+    {
+        question: "Kacamata khusus tentara untuk melihat di tempat gelap gulita disebut...",
+        options: ["Virtual Reality", "Night Vision", "Augmented Reality", "3D Glasses"],
+        answer: 1
+    },
+
+    // --- PENGETAHUAN DASAR KOMPUTER & CODING ---
     {
         question: "Apa kepanjangan dari IoT?",
-        options: ["Internet of Things", "Internet of Tokens", "Internet of Transactions", "Internet of Telindung"],
-        answer: 0
+        options: ["Internet of Tokens", "Internet of Transactions", "Internet of Telindung", "Internet of Things"],
+        answer: 3
     },
     {
-        question: "Dalam sistem biner komputer, angka berapa saja yang digunakan?",
-        options: ["0 dan 1", "1 dan 2", "0 sampai 9", "1 sampai 10"],
-        answer: 0
-    },
-    {
-        question: "Dalam pemrograman, apa yang dimaksud dengan debugging?",
-        options: ["Mencari dan memperbaiki kesalahan pada program", "Menghapus semua variabel", "Mengubah kode menjadi gambar", "Mengganti perangkat keras komputer"],
-        answer: 0
-    },
-    {
-        question: "Manakah yang merupakan contoh bahasa pemrograman?",
-        options: ["HTTP", "HTML", "Python", "Wi-Fi"],
-        answer: 2
-    },
-    {
-        question: "Apa kepanjangan dari SQL?",
-        options: ["System Question Language", "Software Query Logic", "Structured Query Language", "Standard Queue Link"],
-        answer: 2
-    },
-    {
-        question: "Apa yang dimaksud dengan open-source software?",
-        options: ["Perangkat lunak yang hanya bisa digunakan tanpa internet", "Perangkat lunak yang tidak boleh dimodifikasi", "Perangkat lunak yang kode sumbernya terbuka dan dapat dipelajari/dimodifikasi", "Perangkat lunak yang selalu berbayar"],
-        answer: 2
-    },
-    {
-        question: "Apa kepanjangan CPU?",
-        options: ["Central Processing Unit", "Computer Personal Unit", "Central Program Unit", "Control Processing User"],
-        answer: 0
-    },
-    {
-        question: "Apa fungsi RAM?",
-        options: ["Penyimpanan permanen", "Memori penyimpanan sementara saat program berjalan", "Pendingin CPU", "Antivirus"],
+        question: "Angka yang digunakan dalam sistem biner komputer adalah...",
+        options: ["1 dan 2", "0 dan 1", "0 sampai 9", "1 sampai 10"],
         answer: 1
     },
     {
-        question: "Apa kepanjangan AI?",
-        options: ["Automatic Internet", "Advanced Input", "Artificial Intelligence", "Active Interface"],
+        question: "Istilah untuk proses mencari dan memperbaiki error pada program adalah...",
+        options: ["Compiling", "Rendering", "Debugging", "Browsing"],
         answer: 2
     },
     {
-        question: "Bahasa markup standar untuk membuat struktur halaman web adalah...",
-        options: ["HTML", "SQL", "Python", "C++"],
+        question: "Manakah yang merupakan bahasa pemrograman?",
+        options: ["HTTP", "HTML", "Wi-Fi", "Python"],
+        answer: 3
+    },
+    {
+        question: "Apa kepanjangan dari Wi-Fi?",
+        options: ["Wireless Fidelity", "Wired Fiber", "Wide Frequency", "Wireless Finder"],
         answer: 0
     },
     {
-        question: "Apa fungsi Git?",
-        options: ["Mengedit foto", "Mengelola versi kode (version control)", "Memutar video", "Menghapus virus"],
+        question: "Apa kepanjangan dari CPU?",
+        options: ["Computer Personal Unit", "Central Processing Unit", "Central Program Unit", "Control Processing User"],
         answer: 1
     },
     {
-        question: "Apa fungsi CSS dalam pengembangan web?",
-        options: ["Mengelola database", "Membuat server", "Mengatur tampilan dan gaya halaman web", "Menghapus kode"],
+        question: "Komponen komputer yang berfungsi sebagai memori sementara adalah...",
+        options: ["Harddisk", "Monitor", "RAM", "Keyboard"],
         answer: 2
+    },
+    {
+        question: "Apa kepanjangan dari AI?",
+        options: ["Automatic Internet", "Advanced Input", "Active Interface", "Artificial Intelligence"],
+        answer: 3
+    },
+    {
+        question: "Bahasa dasar untuk membuat kerangka halaman web adalah...",
+        options: ["SQL", "HTML", "Python", "C++"],
+        answer: 1
+    },
+    {
+        question: "Istilah untuk kesalahan atau cacat pada aplikasi/game disebut...",
+        options: ["Fitur", "Server", "Bug", "Cloud"],
+        answer: 2
+    },
+    {
+        question: "Perangkat yang berfungsi memancarkan sinyal internet nirkabel di rumah disebut...",
+        options: ["Processor", "Motherboard", "Scanner", "Router Wi-Fi"],
+        answer: 3
+    },
+    {
+        question: "Penyimpanan data online di internet (seperti Google Drive) disebut penyimpanan...",
+        options: ["Cloud", "Floppy", "Flashdisk", "Harddisk"],
+        answer: 0
     }
 ];
